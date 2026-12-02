@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — TEIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+  <div id="site-header"></div>
+
+  <main class="auth-wrap">
+    <aside class="auth-aside">
+      <div>
+        <span class="eyebrow" style="color: var(--salvia);">Bem-vindo de volta</span>
+        <h2>Entre na sua conta e continue aprendendo.</h2>
+        <p>Tudo o que você criou continua salvo neste navegador.</p>
+      </div>
+      <figure class="auth-aside-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="Pessoa trabalhando em um laptop">
+      </figure>
+    </aside>
+
+    <section class="auth-main">
+      <div class="auth-card">
+        <h1>Entrar</h1>
+        <p class="lead">Acesse com o e-mail e a senha cadastrados.</p>
+
+        <div class="alert alert-info small">
+          <strong>Conta de demonstração:</strong> moises@teia.com &nbsp;|&nbsp; senha <strong>teia123</strong>
+        </div>
+
+        <form id="formLogin" novalidate>
+          <div class="alert alert-error" id="loginErro" hidden></div>
+
+          <div class="field">
+            <label class="label" for="emailLogin">E-mail <span class="req">*</span></label>
+            <input class="input" id="emailLogin" type="email" autocomplete="email">
+            <div class="field-error" data-error="emailLogin"></div>
+          </div>
+
+          <div class="field mt-2">
+            <label class="label" for="senhaLogin">Senha <span class="req">*</span></label>
+            <input class="input" id="senhaLogin" type="password" autocomplete="current-password">
+            <div class="field-error" data-error="senhaLogin"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block mt-3">Entrar</button>
+        </form>
+
+        <p class="auth-foot">
+          Ainda não tem conta? <a href="cadastro.html">Criar conta</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

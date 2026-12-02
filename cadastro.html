@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar conta — TEIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cadastro">
+  <div id="site-header"></div>
+
+  <main class="auth-wrap">
+    <aside class="auth-aside">
+      <div>
+        <span class="eyebrow" style="color: var(--salvia);">Nova conta</span>
+        <h2>Entre para a teia de pessoas que se ensinam.</h2>
+        <p>Uma conta no TEIA abre portas para trocas significativas. Crie a sua em poucos minutos.</p>
+      </div>
+      <figure class="auth-aside-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Pessoas estudando em conjunto">
+      </figure>
+    </aside>
+
+    <section class="auth-main">
+      <div class="auth-card">
+        <h1>Criar sua conta</h1>
+        <p class="lead">Preencha os campos para começar. Tudo é salvo localmente neste navegador.</p>
+
+        <form id="formCadastro" novalidate>
+          <div class="alert alert-error" id="cadastroErro" hidden></div>
+          <div class="alert alert-success" id="cadastroSucesso" hidden></div>
+
+          <div class="form-grid">
+            <div class="field field-full">
+              <label class="label" for="nome">Nome completo <span class="req">*</span></label>
+              <input class="input" id="nome" name="nome" type="text" autocomplete="name">
+              <div class="field-error" data-error="nome"></div>
+            </div>
+
+            <div class="field">
+              <label class="label" for="usuario">Nome de usuário <span class="req">*</span></label>
+              <input class="input" id="usuario" name="usuario" type="text" placeholder="sem espaços">
+              <div class="field-error" data-error="usuario"></div>
+            </div>
+
+            <div class="field">
+              <label class="label" for="email">E-mail <span class="req">*</span></label>
+              <input class="input" id="email" name="email" type="email" autocomplete="email">
+              <div class="field-error" data-error="email"></div>
+            </div>
+
+            <div class="field">
+              <label class="label" for="senha">Senha <span class="req">*</span></label>
+              <input class="input" id="senha" name="senha" type="password" autocomplete="new-password">
+              <div class="field-hint">Mínimo de 6 caracteres.</div>
+              <div class="field-error" data-error="senha"></div>
+            </div>
+
+            <div class="field">
+              <label class="label" for="confirmar">Confirmar senha <span class="req">*</span></label>
+              <input class="input" id="confirmar" name="confirmar" type="password" autocomplete="new-password">
+              <div class="field-error" data-error="confirmar"></div>
+            </div>
+
+            <div class="field">
+              <label class="label" for="faixa">Faixa etária <span class="req">*</span></label>
+              <select class="select" id="faixa" name="faixa">
+                <option value="">Selecione</option>
+                <option value="13-17">13 a 17 anos</option>
+                <option value="18-25">18 a 25 anos</option>
+                <option value="26-40">26 a 40 anos</option>
+                <option value="41-60">41 a 60 anos</option>
+                <option value="60+">60+ anos</option>
+              </select>
+              <div class="field-error" data-error="faixa"></div>
+            </div>
+
+            <div class="field">
+              <label class="label" for="tipo">Tipo de usuário <span class="req">*</span></label>
+              <select class="select" id="tipo" name="tipo">
+                <option value="">Selecione</option>
+                <option value="estudante">Estudante</option>
+                <option value="educador">Educador</option>
+                <option value="ambos">Estudante e Educador</option>
+              </select>
+              <div class="field-error" data-error="tipo"></div>
+            </div>
+
+            <div class="field field-full">
+              <label class="label" for="interesses">Interesses <span class="req">*</span></label>
+              <div class="chips" id="interessesChips">
+                <span class="chip" data-interesse="Fotografia">Fotografia</span>
+                <span class="chip" data-interesse="Desenho">Desenho</span>
+                <span class="chip" data-interesse="Programação">Programação</span>
+                <span class="chip" data-interesse="Idiomas">Idiomas</span>
+                <span class="chip" data-interesse="Escrita">Escrita</span>
+                <span class="chip" data-interesse="Culinária">Culinária</span>
+                <span class="chip" data-interesse="Música">Música</span>
+                <span class="chip" data-interesse="Design">Design</span>
+                <span class="chip" data-interesse="Comunicação">Comunicação</span>
+                <span class="chip" data-interesse="Artesanato">Artesanato</span>
+              </div>
+              <div class="field-hint">Clique nos interesses que combinam com você.</div>
+              <div class="field-error" data-error="interesses"></div>
+            </div>
+
+            <div class="field field-full">
+              <label class="label" for="bio">Breve apresentação</label>
+              <textarea class="textarea" id="bio" name="bio" placeholder="Conte um pouco sobre você, o que gosta de aprender e o que gosta de ensinar."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block mt-3">Criar conta</button>
+        </form>
+
+        <p class="auth-foot">
+          Já tem conta? <a href="login.html">Entrar</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comunidade — TEIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="comunidade">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section class="page-head">
+      <span class="eyebrow">Comunidade</span>
+      <h1>O que está acontecendo na teia</h1>
+      <p class="lead">Compartilhe experiências, proponha projetos e participe de desafios.</p>
+    </section>
+
+    <div class="dash-grid">
+      <div class="stack-lg">
+        <section class="dash-card">
+          <h3 style="margin-bottom:1rem;">Compartilhar</h3>
+          <form id="formPost" class="stack">
+            <div class="form-grid">
+              <div class="field">
+                <label class="label">Tipo</label>
+                <select class="select" id="postTipo">
+                  <option value="experiencia">Experiência</option>
+                  <option value="projeto">Projeto colaborativo</option>
+                  <option value="desafio">Desafio</option>
+                  <option value="grupo">Grupo de interesse</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="label">Imagem (URL, opcional)</label>
+                <input class="input" id="postImagem" placeholder="https://...">
+              </div>
+            </div>
+            <div class="field">
+              <label class="label">Título <span class="req">*</span></label>
+              <input class="input" id="postTitulo">
+            </div>
+            <div class="field">
+              <label class="label">Texto <span class="req">*</span></label>
+              <textarea class="textarea" id="postTexto"></textarea>
+            </div>
+            <div class="field-error" id="postErro"></div>
+            <button type="submit" class="btn btn-primary">Publicar</button>
+          </form>
+        </section>
+
+        <div id="feedPosts" class="stack-lg"></div>
+      </div>
+
+      <aside class="stack-lg">
+        <section class="dash-card">
+          <h3>Grupos de interesse</h3>
+          <div class="dash-list">
+            <div class="dash-item"><div class="dash-item-body"><h4>Fotografia</h4><p>142 membros</p></div></div>
+            <div class="dash-item"><div class="dash-item-body"><h4>Programação</h4><p>210 membros</p></div></div>
+            <div class="dash-item"><div class="dash-item-body"><h4>Escrita criativa</h4><p>87 membros</p></div></div>
+            <div class="dash-item"><div class="dash-item-body"><h4>Música</h4><p>95 membros</p></div></div>
+          </div>
+        </section>
+
+        <section class="dash-card">
+          <h3>Desafios ativos</h3>
+          <div class="dash-list">
+            <div class="dash-item"><div class="dash-item-body"><h4>Escrever 100 palavras/dia</h4><p>30 dias · 12 participantes</p></div></div>
+            <div class="dash-item"><div class="dash-item-body"><h4>Uma foto por dia</h4><p>14 dias · 24 participantes</p></div></div>
+            <div class="dash-item"><div class="dash-item-body"><h4>Microcurso em 7 dias</h4><p>7 dias · 8 participantes</p></div></div>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/comunidade.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursos — TEIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cursos">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section class="page-head">
+      <div class="between">
+        <div>
+          <span class="eyebrow">Catálogo</span>
+          <h1>Cursos do TEIA</h1>
+          <p class="lead">Aprenda com pessoas da comunidade, no seu ritmo e do seu jeito.</p>
+        </div>
+        <a href="criar-curso.html" class="btn btn-primary">Publicar meu curso</a>
+      </div>
+    </section>
+
+    <form class="toolbar" onsubmit="return false;">
+      <div class="search-row">
+        <input class="input" id="buscaCursos" type="search" placeholder="Buscar curso pelo nome...">
+        <button class="btn btn-ghost" type="button" id="limparCursos">Limpar</button>
+      </div>
+      <div class="filter-row">
+        <div class="filter-group">
+          <span class="filter-group-label">Categoria</span>
+          <select class="select" id="catCursos"><option value="">Todas</option></select>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group-label">Nível</span>
+          <select class="select" id="nivelCursos">
+            <option value="">Todos</option>
+            <option>Iniciante</option>
+            <option>Intermediário</option>
+            <option>Avançado</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group-label">Modalidade</span>
+          <select class="select" id="modCursos">
+            <option value="">Todas</option>
+            <option>Online</option>
+            <option>Presencial</option>
+            <option>Híbrido</option>
+          </select>
+        </div>
+      </div>
+    </form>
+
+    <p class="results-count" id="contagemCursos"></p>
+    <div class="grid grid-3" id="listaCursos"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/cursos.js"></script>
+</body>
+</html>
