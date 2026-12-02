@@ -1,0 +1,19 @@
+CONTRIBUIÇÃO DOS PARTICIPANTES
+Yasmin Silva Barbosa – Líder do projeto
+
+Responsável pela liderança, organização e coordenação do desenvolvimento do TEIA. Participou da idealização do projeto, do planejamento de suas funcionalidades e da criação de toda a identidade visual. Desenvolveu os códigos em HTML, CSS e JavaScript, sendo também responsável pela implementação da lógica e das funcionalidades do sistema. Além disso, realizou a integração dos arquivos desenvolvidos pelos demais integrantes, revisou os códigos, identificou e corrigiu erros e incompatibilidades, fez os ajustes necessários e acompanhou o funcionamento geral do site, garantindo a consistência e a integração do projeto.
+
+Daniel Denner Pereira Domingos – Desenvolvimento CSS**
+Auxiliou na criação e no desenvolvimento da estilização do site, contribuindo para a organização visual das páginas, aplicação da identidade visual e ajustes de layout.
+
+João Paulo Silva Gaspar – Desenvolvimento HTML**
+Auxiliou na estruturação das páginas do site por meio do HTML, contribuindo para a organização dos elementos, construção das interfaces e desenvolvimento da estrutura das funcionalidades.
+
+Fernando Augusto Tome – Desenvolvimento HTML**
+Auxiliou na criação e estruturação das páginas HTML, colaborando na organização dos conteúdos, construção das interfaces e ajustes necessários durante o desenvolvimento do projeto.
+
+CONCEITO DO SITE
+O TEIA é uma plataforma de troca de conhecimentos onde pessoas podem ensinar o que sabem e aprender o que querem. Usuários publicam cursos, cadastram talentos e enviam propostas de troca — uma habilidade pode valer outra. É um projeto escolar demonstrativo feito com HTML, CSS e JavaScript puro, com dados salvos no navegador, pensado para conectar estudantes e educadores em uma rede colaborativa de aprendizagem.
+
+FORMAS DE ACESSAR
+Clonar `https://github.com/iluvvvyaya/TEIA.git`, abrir a pasta no VS Code com **Live Server** e entrar pela página de LOGIN com `moises@teia.com` / `teia123` (ou criar uma conta nova pela página Cadastro).
